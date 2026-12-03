@@ -1,0 +1,22 @@
+name: company
+repo: https://github.com/jungwoos/hermes-company
+sha: d7a72be4490b1a1c97231fdfbfe7bc07cf6c762d
+subdir: ""
+title: Company
+description: "Your Hermes agents as a team on one Desktop page: an org chart (you, the default profile, one box per project, shared worker profiles, with a line from each worker to the project whose card it is running), running slots against kanban.max_in_progress, queued/running/blocked/done-today counts per kanban board, cards that need attention (blocked, sent back in review, repeated failures, silent or overrunning runs), and today's card runs on one timeline, plus a status bar chip. Works with no setup (one project per non-archived board). Optional approvals: a project with a coordinator profile shows items from its STATUS_LINE.md with Approve, Done and Details buttons. Disclosure — reads config.yaml, kanban databases (read-only), profile cron job files and the coordinator workspace files STATUS_LINE.md, APPROVALS.md and NEEDS.md, plus project files the user lists in an optional projects file; writes only APPROVALS.md and approval-run.log in a coordinator's workspace when the user presses Approve or Done; Approve runs `hermes -p <coordinator> cron run <job>` once; Details runs `gh pr view` in the project's own folder when an item names a PR and the project has a remote; no network calls of its own, no telemetry; no agent tools, hooks, middleware or env vars."
+maintainer: jungwoos
+tier: community
+category: desktop
+requires_hermes: ">=0.23.6"
+docs_url: https://github.com/jungwoos/hermes-company#readme
+version: "0.2.0"
+screenshots:
+  - https://raw.githubusercontent.com/jungwoos/hermes-company/d7a72be4490b1a1c97231fdfbfe7bc07cf6c762d/docs/screenshots/company-light.png
+  - https://raw.githubusercontent.com/jungwoos/hermes-company/d7a72be4490b1a1c97231fdfbfe7bc07cf6c762d/docs/screenshots/company-dark.png
+  - https://raw.githubusercontent.com/jungwoos/hermes-company/d7a72be4490b1a1c97231fdfbfe7bc07cf6c762d/docs/screenshots/company-details.png
+platforms: []
+capabilities:
+  provides_tools: []
+  provides_hooks: []
+  provides_middleware: []
+  requires_env: []
